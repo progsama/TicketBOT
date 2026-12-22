@@ -1,0 +1,17 @@
+node_modules/
+
+.env
+.env.*
+
+results.json
+results.json.tmp
+
+sent-alerts.json
+sent-alerts.json.tmp
+
+predeployment-output.txt
+
+*.log
+coverage/
+playwright-report/
+test-results/
